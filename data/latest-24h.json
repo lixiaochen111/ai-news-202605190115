@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T20:07:33.486457Z",
+  "generated_at": "2026-11-30T07:03:53.435728Z",
   "window_hours": 24,
   "total_items": 0,
   "total_items_ai_raw": 0,
-  "total_items_raw": 1631,
-  "total_items_all_mode": 1435,
+  "total_items_raw": 1790,
+  "total_items_all_mode": 1588,
   "topic_filter": "ai_relevance_scoring_v0_4",
   "ai_relevance_threshold": 0.65,
   "ai_filter_stats": {
@@ -13,11 +13,11 @@
     "tier_1": 0,
     "tier_2": 0,
     "blacklisted": 0,
-    "items_before_filter": 1631,
+    "items_before_filter": 1790,
     "items_after_filter": 0,
     "filter_pass_rate": "0.0%"
   },
-  "archive_total": 69743,
+  "archive_total": 68560,
   "site_count": 14,
   "source_count": 0,
   "site_stats": [
@@ -25,37 +25,43 @@
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 0,
-      "raw_count": 1231
+      "raw_count": 1335
+    },
+    {
+      "site_id": "aibase",
+      "site_name": "AIbase",
+      "count": 0,
+      "raw_count": 20
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "count": 0,
-      "raw_count": 47
-    },
-    {
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "count": 0,
-      "raw_count": 79
+      "raw_count": 48
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "count": 0,
-      "raw_count": 194
+      "raw_count": 213
     },
     {
-      "site_id": "zeli",
-      "site_name": "Zeli",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 69
+      "raw_count": 84
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "count": 0,
-      "raw_count": 11
+      "raw_count": 20
+    },
+    {
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "count": 0,
+      "raw_count": 70
     },
     {
       "site_id": "official_ai",
@@ -90,12 +96,6 @@
     {
       "site_id": "aihubtoday",
       "site_name": "AI HubToday",
-      "count": 0,
-      "raw_count": 0
-    },
-    {
-      "site_id": "aibase",
-      "site_name": "AIbase",
       "count": 0,
       "raw_count": 0
     },
