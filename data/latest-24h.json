@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T20:03:07.301955Z",
+  "generated_at": "2026-12-07T07:03:10.873169Z",
   "window_hours": 24,
   "total_items": 0,
   "total_items_ai_raw": 0,
-  "total_items_raw": 3647,
-  "total_items_all_mode": 3287,
+  "total_items_raw": 2810,
+  "total_items_all_mode": 2603,
   "topic_filter": "ai_relevance_scoring_v0_4",
   "ai_relevance_threshold": 0.65,
   "ai_filter_stats": {
@@ -13,11 +13,11 @@
     "tier_1": 0,
     "tier_2": 0,
     "blacklisted": 0,
-    "items_before_filter": 3647,
+    "items_before_filter": 2810,
     "items_after_filter": 0,
     "filter_pass_rate": "0.0%"
   },
-  "archive_total": 61322,
+  "archive_total": 60620,
   "site_count": 14,
   "source_count": 0,
   "site_stats": [
@@ -25,25 +25,43 @@
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 83
+      "raw_count": 81
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 0,
-      "raw_count": 2613
+      "raw_count": 1694
     },
     {
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
+      "site_id": "aibase",
+      "site_name": "AIbase",
       "count": 0,
-      "raw_count": 656
+      "raw_count": 20
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "count": 0,
-      "raw_count": 203
+      "raw_count": 213
+    },
+    {
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "count": 0,
+      "raw_count": 704
+    },
+    {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "count": 0,
+      "raw_count": 19
+    },
+    {
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "count": 0,
+      "raw_count": 54
     },
     {
       "site_id": "opmlrss",
@@ -55,19 +73,7 @@
       "site_id": "aihot",
       "site_name": "AI HOT",
       "count": 0,
-      "raw_count": 5
-    },
-    {
-      "site_id": "zeli",
-      "site_name": "Zeli",
-      "count": 0,
-      "raw_count": 57
-    },
-    {
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "count": 0,
-      "raw_count": 13
+      "raw_count": 8
     },
     {
       "site_id": "official_ai",
@@ -96,12 +102,6 @@
     {
       "site_id": "aihubtoday",
       "site_name": "AI HubToday",
-      "count": 0,
-      "raw_count": 0
-    },
-    {
-      "site_id": "aibase",
-      "site_name": "AIbase",
       "count": 0,
       "raw_count": 0
     }
