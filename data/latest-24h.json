@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T20:53:22.779647Z",
+  "generated_at": "2026-12-17T05:07:52.443037Z",
   "window_hours": 24,
   "total_items": 0,
   "total_items_ai_raw": 0,
-  "total_items_raw": 3611,
-  "total_items_all_mode": 3311,
+  "total_items_raw": 4423,
+  "total_items_all_mode": 4020,
   "topic_filter": "ai_relevance_scoring_v0_4",
   "ai_relevance_threshold": 0.65,
   "ai_filter_stats": {
@@ -13,25 +13,37 @@
     "tier_1": 0,
     "tier_2": 0,
     "blacklisted": 0,
-    "items_before_filter": 3611,
+    "items_before_filter": 4423,
     "items_after_filter": 0,
     "filter_pass_rate": "0.0%"
   },
-  "archive_total": 53466,
+  "archive_total": 53190,
   "site_count": 14,
   "source_count": 0,
   "site_stats": [
     {
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "count": 0,
-      "raw_count": 111
-    },
-    {
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 0,
-      "raw_count": 2087
+      "raw_count": 2874
+    },
+    {
+      "site_id": "aibase",
+      "site_name": "AIbase",
+      "count": 0,
+      "raw_count": 42
+    },
+    {
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "count": 0,
+      "raw_count": 932
+    },
+    {
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "count": 0,
+      "raw_count": 118
     },
     {
       "site_id": "opmlrss",
@@ -40,46 +52,34 @@
       "raw_count": 61
     },
     {
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "count": 0,
-      "raw_count": 899
-    },
-    {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "count": 0,
-      "raw_count": 292
+      "raw_count": 284
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "count": 0,
-      "raw_count": 70
-    },
-    {
-      "site_id": "official_ai",
-      "site_name": "Official AI Updates",
-      "count": 0,
-      "raw_count": 19
+      "raw_count": 69
     },
     {
       "site_id": "aihot",
       "site_name": "AI HOT",
       "count": 0,
-      "raw_count": 15
+      "raw_count": 18
     },
     {
-      "site_id": "aibase",
-      "site_name": "AIbase",
+      "site_id": "official_ai",
+      "site_name": "Official AI Updates",
       "count": 0,
-      "raw_count": 28
+      "raw_count": 13
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "count": 0,
-      "raw_count": 19
+      "raw_count": 2
     },
     {
       "site_id": "bestblogs",
